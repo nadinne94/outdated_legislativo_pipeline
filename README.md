@@ -1,4 +1,4 @@
-# Pipeline de Dados Legislativos da Câmara dos Deputados
+# [OUTDATED] Pipeline de Dados Legislativos da Câmara dos Deputados
 
 ## Visão Geral do Projeto
 
